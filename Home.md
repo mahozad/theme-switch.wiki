@@ -27,13 +27,17 @@ You can also use CDNs instead of downloading the script manually and hosting it 
     ```html
     <script src="https://unpkg.com/@mahozad/theme-switch"></script>
     <!-- OR -->
-    <script src="https://cdn.jsdelivr.net/npm/@mahozad/theme-switch"></script>    
+    <script src="https://cdn.jsdelivr.net/npm/@mahozad/theme-switch"></script>
+    <!-- OR -->
+    <script src="https://cdn.skypack.dev/@mahozad/theme-switch"></script>
     ```
   - Using a specific version:
     ```html
     <script src="https://unpkg.com/@mahozad/theme-switch@1.0.0"></script>
     <!-- OR -->
     <script src="https://cdn.jsdelivr.net/npm/@mahozad/theme-switch@1.0.0"></script>
+    <!-- OR -->
+    <script src="https://cdn.skypack.dev/@mahozad/theme-switch@1.0.0"></script>
     ```
 
 ## Node.js and npm
