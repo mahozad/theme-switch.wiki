@@ -91,6 +91,7 @@ In your *angular.json* file at the root of your project update the `scripts` pro
 Add the following to your *app.module.ts* file to enable HTML custom elements:
 
 ```typescript
+import {CUSTOM_ELEMENTS_SCHEMA} from '@angular/core';
 @NgModule({
     /* ... */
     schemas: [CUSTOM_ELEMENTS_SCHEMA]
