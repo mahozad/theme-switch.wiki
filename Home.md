@@ -76,7 +76,7 @@ From command line, install the library:
 npm install --save @mahozad/theme-switch
 ```
 
-In your *angular.json* file at the root of your project update the `scripts` property like this:
+In your *angular.json* file at the root of your project update the `scripts` property like follows (Angular automatically minifies the script so do not use the minified version of the library —`.min.js` file— or the script may run with errors in production):
 
 ```json
 "scripts": [
