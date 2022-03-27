@@ -81,7 +81,7 @@ In your *angular.json* file at the root of your project update the `scripts` pro
 ```json
 "scripts": [
   {
-    "input": "node_modules/@mahozad/theme-switch/dist/theme-switch.min.js",
+    "input": "node_modules/@mahozad/theme-switch/dist/theme-switch.js",
     "inject": false,
     "bundleName": "theme-switch"
   }
